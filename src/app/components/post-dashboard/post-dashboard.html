@@ -1,0 +1,13 @@
+<div class="row">
+    @for(post of postArr; track post.id){
+
+        <div class="col-md-4 mt-4">
+        <app-post-card
+        [postObj]="post"
+        ></app-post-card>
+    </div>
+    }
+   
+</div>
+
+ 

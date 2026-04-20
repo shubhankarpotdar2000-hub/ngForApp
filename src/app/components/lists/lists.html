@@ -1,0 +1,15 @@
+<ul class="list-group">
+    @for(s of skills; let i = $index; track i; let  isEven = $even; let isOdd = $odd){
+         <li 
+         class="list-group-item"
+        [ngClass]="{
+            'bg-success' : isEven,
+            'bg-warning' : isOdd,
+
+        }"
+         >
+         {{s}}
+    </li>
+    }
+   
+</ul>

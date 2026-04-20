@@ -1,0 +1,32 @@
+<table class="table table-bordered table-striped">
+    <thead class="alert-warning">
+
+        <tr>
+            <th>sr.No</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Contact</th>
+            <th>Student id</th>
+            <th>Edit</th>
+            <th>Remove</th>
+
+        </tr>
+    </thead>
+    <tbody class="alert-danger">
+        @for(std of stdArr; track std.stdId; let i = $index){
+    
+            <tr>
+                <td>{{i + 1}}</td>
+                <td>{{std.fname}} {{std.lname}}</td>
+                <td>{{std.email}}</td>
+                <td>{{std.contact}}</td>
+                <td>{{std.stdId}}</td>
+                <td>Edit</td>
+                <td>remove</td>
+
+            </tr>
+
+        }
+    </tbody>
+
+</table>
